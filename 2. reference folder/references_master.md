@@ -448,3 +448,50 @@ REF-172 (Connors 2023, ตรวจ DOI แล้วในรอบ 9) ใช้
 | REF-317 | [Thai PBS World 26 มิ.ย.](https://www.thaipbsworld.com/news/nacc-asked-to-investigate-des-ministry%E2%80%99s-%E2%80%98th-ai-passport%E2%80%99-project); [Thai PBS World 1 ก.ย.](https://www.thaipbsworld.com/politics/nacc-probe-sought-into-des-minister-and-others-over-%E2%80%98th-ai-passport%E2%80%99-project); [Thai PBS World 21 ก.ย.](https://www.thaipbsworld.com/politics/558277); [MGR Online 17 ก.ย.](https://mgronline.com/cyberbiz/detail/9690000090894) | B | 35.6 ข้อ 9; บทความ 9.3 | อ่านผ่านตัวช่วยอ่านหน้าเว็บ 5 ธ.ค. 2026; สะกดชื่อรัฐมนตรี "ไชยชนก" ตาม MGR Online และ The Standard |
 | REF-318 | [รายงานการประชุมคณะกรรมการค่าจ้าง ชุดที่ 22 ครั้งที่ 3/2569](https://www.mol.go.th/wp-content/uploads/sites/2/2026/06/8.-3-69-%E0%B8%A8%E0%B8%9B%E0%B8%97.-%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7.pdf) (P); [Thai PBS 503458](https://www.thaipbs.or.th/news/content/503458); [The Standard 4 ธ.ค.](https://thestandard.co/wage-board-fails-agree-minimum-wage/) (B) | P / B | 43.8 | รายงานการประชุมอ่านเอง (pdftotext); ข่าวอ่านผ่านตัวช่วยอ่านหน้าเว็บ 5 ธ.ค. 2026 |
 | REF-319 | [ฐานเศรษฐกิจ 617588](https://www.thansettakij.com/economy/617588); [ไทยรัฐ 2837420](https://www.thairath.co.th/news/society/2837420); [ฐานเศรษฐกิจ 627900](https://www.thansettakij.com/economy/627900); [ฐานเศรษฐกิจ 628068](https://www.thansettakij.com/economy/628068) | B | 43.10 | อ่านผ่านตัวช่วยอ่านหน้าเว็บ 5 ธ.ค. 2026; prachachat และ amarintv เปิดไม่ได้ (403), prd.go.th ใบรับรองผิด |
+
+## แหล่งใหม่รอบ T101: บทความการเมืองจาก The101.world และ The Momentum (5 ธันวาคม 2026)
+
+ผู้ใช้ส่งลิงก์ทั้ง 13 ชิ้น อ่านฉบับเต็มทุกชิ้นแล้ว บันทึกรายชิ้นและรายการตรวจอยู่ที่ [source_notes_round_T101_2026-12-05.md](../1.%20memory%20folder/reports/source_notes_round_T101_2026-12-05.md) ยังไม่ได้ใช้ในเอกสารใด ทุกชิ้นเป็นสื่อแนวเสรีนิยม/ก้าวหน้า ต้องระบุว่าเป็นข้อเสนอของผู้เขียน และตรวจตัวเลขกับแหล่งต้นทางก่อนใช้
+
+| รหัส | ผลงาน | ระดับ | ใช้ยืนยัน (แผน) | หมายเหตุ |
+| --- | --- | --- | --- | --- |
+| REF-320 | [สายชล สัตยานุรักษ์, "ภัยคุกคามอนุรักษนิยมไทย: วิธีคิดและเส้นทางการปรับตัว," The101.world, 16 พ.ย. 2026](https://www.the101.world/thai-conservatism-ideological-crisis-1/) | B | 24.4, 35, 39.3, 46.1 (แผนข้อ 9) | ซีรีส์ "ทางเดินสู่วิกฤตทางอุดมการณ์ของอนุรักษนิยมไทย" ตอน 1; อ้างนิธิ 2558, เก่งกิจ 2552, กนกรัตน์ 2024, อาสา คำภา 2564 |
+| REF-321 | [สายชล สัตยานุรักษ์, "เมื่ออนุรักษนิยมไทยเลือกสวนกระแสสังคม," The101.world, 23 พ.ย. 2026](https://www.the101.world/thai-conservatism-ideological-crisis-2/) | B | 35, 46.1–46.3, 2.6 (แผนข้อ 9) | ตอน 2; ตัวเลขเลือกตั้ง ประชามติ กองทุนพรรค นิด้าโพล ต้องตรวจ (V1–V5) |
+| REF-322 | [สายชล สัตยานุรักษ์, "อนุรักษนิยมที่เหลือเพียง 'ราชาชาตินิยม'," The101.world, 30 พ.ย. 2026](https://www.the101.world/thai-conservatism-ideological-crisis-3/) | B | 41.3, 42.4, 46.2, 36.2, 43.2 (แผนข้อ 9) | ตอน 3; อ้างสมชาย 2562, เข็มทอง 2563, กฤษณพชร 2562, ธงชัย 2025 และ 2569; ตอนสุดท้ายยังไม่เผยแพร่ ณ วันที่อ่าน |
+| REF-323 | [สมชาย ปรีชาศิลปกุล, "ระบอบสีน้ำเงิน = สมาพันธ์บ้านใหญ่ + องค์กรอิสระ + ?," The101.world, 13 ก.ย. 2026](https://www.the101.world/blue-color-regime/) | B | 35.6, 36.2 (แผนข้อ 9) | คอลัมน์ ไม่มีเชิงอรรถ ใช้เฉพาะกรอบ "สมาพันธ์บ้านใหญ่" |
+| REF-324 | [สมชาย ปรีชาศิลปกุล, "'สภาสูงของอังกฤษเป็นการรักษาประโยชน์ของคนชั้นสูง วุฒิสภาที่เราสร้างขึ้นเป็นการรักษาผลประโยชน์ของคนทุกระดับชั้น'," The101.world, 19 ส.ค. 2026](https://www.the101.world/senate-design-2560/) | B | 35.6 (วุฒิสภา), 41.1 (แผนข้อ 9) | ยกถ้อยคำจาก *ความในใจของคณะกรรมการร่างรัฐธรรมนูญ 2560* (ส.ค. 2561) พร้อมเลขหน้า ต้องหาตัวเอกสารมาตรวจ |
+| REF-325 | [ภาสกร ธรรมโชติ, "อำนาจไม่ได้ถูกยึด แต่เรายกให้ด้วยการปล่อยผ่าน ว่าด้วยห่วงโซ่อุปทานของระบบ," The101.world, 29 ก.ย. 2026](https://www.the101.world/power-politics-supply-chain/) | B | 42, 43.2, 43.4 (แผนข้อ 9) | สรุป Weisberg, *Profiles in Cowardice* (2026); ตัวเลขคดี สว. 427/77/26 ต่างจาก 35.6 (V11) |
+| REF-326 | [เข็มทอง ต้นสกุลรุ่งเรือง, "หันขวากันทุกคน," The101.world, 8 พ.ค. 2025](https://www.the101.world/rise-of-thai-new-right/) | B | 25.3, 35.6, 37.2; บทในแผน 50–51 | จำแนก "ขวาเก่า/ขวาใหม่" ของไทย เขียนก่อนการปะทะชายแดน ก.ค. 2568 |
+| REF-327 | [สมคิด พุทธศรี และ อรพิณ ยิ่งยงพัฒนา, "การกลับมาของอนุรักษนิยม ที่ 'เรา' เป็นส่วนหนึ่งในนั้น," The101.world (Editor's Talk), 2 ส.ค. 2025](https://www.the101.world/editors-talk-nationalism-and-humanity/) | B | 1 (ท่าที), 21, 37.1 (กล่องตัวอย่าง) | บทบรรณาธิการ ไม่ใช่หลักฐานเชิงประจักษ์ |
+| REF-328 | [ธเนศ อาภรณ์สุวรรณ, "'ขวาใหม่' สหรัฐฯ กับการรื้อถอนระเบียบโลกใหม่," The101.world, 5 ก.พ. 2026](https://www.the101.world/us-new-right/) | B | 26.6 (หลังตรวจข่าว) | ข้อเท็จจริงประวัติศาสตร์บางจุดต้องตรวจ (เรแกน 1980/81, fusionism vs New Right, Rothbard) |
+| REF-329 | [ปาณิส โพธิ์ศรีวังชัย, "THE PRINCE 2019: มาคิอาเวลลีกับการเมืองไทย เมื่อกลอำนาจอยู่ในมือพ่อมด," The101.world, 15 ก.พ. 2019](https://www.the101.world/the-prince-2019/) | B | 35.1–35.3 หรือ 34.3 (หลังหาวิทยานิพนธ์) | สัมภาษณ์ กานต์ บุณยะกาญจน; ต้องหาวิทยานิพนธ์และบทความเยรินี *JSS* 1904 |
+| REF-330 | [ชลธิชา อินทะชัย / กองบรรณาธิการ, "การเมืองโลก 2025: โลกเอียงขวา สงครามไม่จบ คนรุ่นใหม่สู้ไม่ถอย," The101.world, 23 ธ.ค. 2025](https://www.the101.world/2025-global-politics-wrap/) | B | แผนที่ตั้งต้นของบท 48–51 และ 30.2 | บทสรุปข่าว ใช้ตามลิงก์บทความเฉพาะเรื่อง ไม่ใช้เป็นแหล่งข้อเท็จจริงโดยตรง |
+| REF-331 | [ชลิดา หนูหล้า (เรียบเรียง), "ก้าวต่อไปของไทย ในวันที่โลก 'เหวี่ยงซ้ายป่ายขวา' กับ สมชัย สุวรรณบรรณ," The101.world, 17 ก.ค. 2024](https://www.the101.world/somchai-suwanban/) | B | 27.1 (ถ้าต้องการตัวเลข 2024) | ข้อมูลส่วนใหญ่ล้าสมัยกว่าบทที่ 27 |
+| REF-332 | [สุภชาติ เล็บนาค, "จาก 'ตามน้ำ' ถึง 'อยู่เป็น' ความถดถอยและความสิ้นหวังของระบบราชการไทย," The Momentum (From The Desk), 19 ก.พ. 2022](https://themomentum.co/fromthedesk-thai-gov-service/) | B | 38.3, 38.7; เอกสารแยก | ตัวเลขกำลังคนและเงินเดือนไม่มีแหล่งอ้าง ต้องตรวจกับ ก.พ. (V12) |
+| REF-333 | [สายชล สัตยานุรักษ์, "มรดกทางประวัติศาสตร์และการบังเกิด 'ตุลาการภิวัตน์' ในรัฐไทย," *วารสารนิติสังคมศาสตร์ มหาวิทยาลัยเชียงใหม่* 9(1), 2016: 8–58](https://so01.tci-thaijo.org/index.php/CMUJLSS/article/view/64689) | A | 24.4, 41.3 (C212, C217) | อ่านบทคัดย่อไทยและอังกฤษ |
+| REF-334 | [เดลินิวส์, "วิกฤตความเชื่อมั่น! KPI Poll ชี้คนไทย 'ไม่ไว้ใจหน่วยงานรัฐ'," 8 พ.ค. 2026](https://www.dailynews.co.th/news/5843763/) | B | 25.3, 41.3 (C213, C218) | รายงานข่าวผลสำรวจ KPI Poll ครั้งที่ 19 ยังไม่ได้อ่านรายงานฉบับเต็มของสถาบันพระปกเกล้า |
+| REF-335 | [Thai Publica, ศาลรัฐธรรมนูญวินิจฉัยบาร์โค้ดบัตรเลือกตั้ง, 28 ก.ย. 2026](https://thaipublica.org/2026/09/constitutional-court-rules-election-ballot-barcode-constitutional/) | B | 41.3 (C219) | สรุปจากข่าวสำนักงานศาลรัฐธรรมนูญที่ 36/2569 |
+| REF-336 | [iLaw, "เจาะผลประชามติ #8กุมภากาเห็นชอบ เสียงรัฐธรรมนูญใหม่ชนะทั้ง 6 ภาค"](https://www.ilaw.or.th/articles/57914) | B | 35.6 (C214) | ตัวเลขตรงกับที่สายชลใช้ |
+
+สถานะการใช้ REF-320–326 ณ 5 ธ.ค. 2026: ใช้แล้วในรอบ T101 กลุ่ม A ส่วนแรก (CHANGELOG C211–C226) REF-327–332 ยังไม่ได้ใช้
+| REF-337 | [Wikipedia: Killing of Alex Pretti](https://en.wikipedia.org/wiki/Alex_Pretti) | C | 26.6 (C228) | อ่านส่วนนำและส่วนเหตุการณ์ หน้าอ้าง Reuters, AP, BBC, NYT ควรหาข่าวต้นทางมาแทนเมื่อเปิดได้ (apnews.com ยังไม่อยู่ในเครือข่าย) |
+| REF-338 | [Wikipedia: 2024 United Kingdom general election](https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election) | C | 27.1 (C229) | ตัวเลขจาก infobox และตารางผล ควรเทียบกับ House of Commons Library |
+
+สถานะการใช้ ณ 5 ธ.ค. 2026 (หลังกลุ่ม B): REF-327, 328, 331, 332 ใช้แล้ว (C227–C231) เหลือ REF-329 (มาคิอาเวลลี ตรวจไม่ได้) และ REF-330 (สำหรับรอบ 17–18B)
+
+สถานะการใช้ ณ 5 ธ.ค. 2026 (หลังกลุ่ม D): REF-320, 322–326, 332–335 ใช้ในเอกสารแยก (BQ61–BQ67) และ REF-322, 323, 325, 326, 334 ใช้ในบทความ (ART04–ART07) ด้วย
+
+## แหล่งใหม่รอบที่ 17: 21.8 และบทที่ 47–48 (5 ธันวาคม 2026)
+
+REF-181 (Rodríguez-Pose, McKay และคณะ, Barari และคณะ, NIST AI 100-4, Sahebi และ Formosa) ใช้แล้วในรอบนี้ สถานะการอ่านแต่ละชิ้นอยู่ใน CHANGELOG รอบที่ 17
+
+| รหัส | ผลงาน | ระดับ | ใช้ยืนยัน | สถานะการตรวจ |
+| --- | --- | --- | --- | --- |
+| REF-339 | [Bob Altemeyer, *The Authoritarians* (2006)](https://theauthoritarians.org/) และ *Right-Wing Authoritarianism* (University of Manitoba Press, 1981) | A | 21.8 | อ่านเล่ม 2006 บทที่ 1 และ 5; เล่ม 1981 ยังไม่ได้อ่าน |
+| REF-340 | [Pratto, Sidanius, Stallworth & Malle (1994), *JPSP* 67(4): 741–763](https://doi.org/10.1037/0022-3514.67.4.741); Duckitt (2001), *Advances in Experimental Social Psychology* 33 | A | 21.8 | Pratto: บทคัดย่อ; Duckitt: ยังไม่ได้อ่าน |
+| REF-341 | [Jost & Banaji (1994), *BJSP* 33: 1–27](https://doi.org/10.1111/j.2044-8309.1994.tb01008.x); [Wikipedia: System justification](https://en.wikipedia.org/wiki/System_justification) | A / C | 21.8 | Jost & Banaji: ยังไม่ได้อ่าน; Wikipedia: ส่วนนำ |
+| REF-342 | [Wikipedia: Deepfake (Liar's dividend)](https://en.wikipedia.org/wiki/Deepfake); [Wikipedia: Executive Order 14110](https://en.wikipedia.org/wiki/Executive_Order_14110) | C | 47.1 | อ่านส่วนที่ใช้ |
+| REF-343 | [Wikipedia: TikTok v. Garland](https://en.wikipedia.org/wiki/TikTok_v._Garland) | C | 47.5 | ควรเทียบกับคำวินิจฉัยฉบับศาล (604 U.S. 56) |
+| REF-344 | [วิกิพีเดีย: พ.ร.บ.การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562](https://th.wikipedia.org/wiki/พระราชบัญญัติการรักษาความมั่นคงปลอดภัยไซเบอร์_พ.ศ._2562) | C | 47.5 | ยังไม่ได้ตรวจตัวบทในราชกิจจานุเบกษา |
+| REF-345 | [Gidron & Hall (2017), *British Journal of Sociology*](https://doi.org/10.1111/1468-4446.12319); [Mutz (2018), *PNAS*](https://doi.org/10.1073/pnas.1718155115); [Norris & Inglehart (2019), *Cultural Backlash*](https://doi.org/10.1017/9781108595841); Hewison (2014), *Democratization* 21(5): 846–866 (ผ่าน Rodríguez-Pose) | A | 48.1, 48.2 | บทคัดย่อ; Hewison ยังไม่ได้อ่าน |
+
