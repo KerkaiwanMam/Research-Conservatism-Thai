@@ -481,3 +481,17 @@ REF-172 (Connors 2023, ตรวจ DOI แล้วในรอบ 9) ใช้
 
 สถานะการใช้ ณ 5 ธ.ค. 2026 (หลังกลุ่ม D): REF-320, 322–326, 332–335 ใช้ในเอกสารแยก (BQ61–BQ67) และ REF-322, 323, 325, 326, 334 ใช้ในบทความ (ART04–ART07) ด้วย
 
+## แหล่งใหม่รอบที่ 17: 21.8 และบทที่ 47–48 (5 ธันวาคม 2026)
+
+REF-181 (Rodríguez-Pose, McKay และคณะ, Barari และคณะ, NIST AI 100-4, Sahebi และ Formosa) ใช้แล้วในรอบนี้ สถานะการอ่านแต่ละชิ้นอยู่ใน CHANGELOG รอบที่ 17
+
+| รหัส | ผลงาน | ระดับ | ใช้ยืนยัน | สถานะการตรวจ |
+| --- | --- | --- | --- | --- |
+| REF-339 | [Bob Altemeyer, *The Authoritarians* (2006)](https://theauthoritarians.org/) และ *Right-Wing Authoritarianism* (University of Manitoba Press, 1981) | A | 21.8 | อ่านเล่ม 2006 บทที่ 1 และ 5; เล่ม 1981 ยังไม่ได้อ่าน |
+| REF-340 | [Pratto, Sidanius, Stallworth & Malle (1994), *JPSP* 67(4): 741–763](https://doi.org/10.1037/0022-3514.67.4.741); Duckitt (2001), *Advances in Experimental Social Psychology* 33 | A | 21.8 | Pratto: บทคัดย่อ; Duckitt: ยังไม่ได้อ่าน |
+| REF-341 | [Jost & Banaji (1994), *BJSP* 33: 1–27](https://doi.org/10.1111/j.2044-8309.1994.tb01008.x); [Wikipedia: System justification](https://en.wikipedia.org/wiki/System_justification) | A / C | 21.8 | Jost & Banaji: ยังไม่ได้อ่าน; Wikipedia: ส่วนนำ |
+| REF-342 | [Wikipedia: Deepfake (Liar's dividend)](https://en.wikipedia.org/wiki/Deepfake); [Wikipedia: Executive Order 14110](https://en.wikipedia.org/wiki/Executive_Order_14110) | C | 47.1 | อ่านส่วนที่ใช้ |
+| REF-343 | [Wikipedia: TikTok v. Garland](https://en.wikipedia.org/wiki/TikTok_v._Garland) | C | 47.5 | ควรเทียบกับคำวินิจฉัยฉบับศาล (604 U.S. 56) |
+| REF-344 | [วิกิพีเดีย: พ.ร.บ.การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562](https://th.wikipedia.org/wiki/พระราชบัญญัติการรักษาความมั่นคงปลอดภัยไซเบอร์_พ.ศ._2562) | C | 47.5 | ยังไม่ได้ตรวจตัวบทในราชกิจจานุเบกษา |
+| REF-345 | [Gidron & Hall (2017), *British Journal of Sociology*](https://doi.org/10.1111/1468-4446.12319); [Mutz (2018), *PNAS*](https://doi.org/10.1073/pnas.1718155115); [Norris & Inglehart (2019), *Cultural Backlash*](https://doi.org/10.1017/9781108595841); Hewison (2014), *Democratization* 21(5): 846–866 (ผ่าน Rodríguez-Pose) | A | 48.1, 48.2 | บทคัดย่อ; Hewison ยังไม่ได้อ่าน |
+
