@@ -474,4 +474,8 @@ REF-172 (Connors 2023, ตรวจ DOI แล้วในรอบ 9) ใช้
 | REF-336 | [iLaw, "เจาะผลประชามติ #8กุมภากาเห็นชอบ เสียงรัฐธรรมนูญใหม่ชนะทั้ง 6 ภาค"](https://www.ilaw.or.th/articles/57914) | B | 35.6 (C214) | ตัวเลขตรงกับที่สายชลใช้ |
 
 สถานะการใช้ REF-320–326 ณ 5 ธ.ค. 2026: ใช้แล้วในรอบ T101 กลุ่ม A ส่วนแรก (CHANGELOG C211–C226) REF-327–332 ยังไม่ได้ใช้
+| REF-337 | [Wikipedia: Killing of Alex Pretti](https://en.wikipedia.org/wiki/Alex_Pretti) | C | 26.6 (C228) | อ่านส่วนนำและส่วนเหตุการณ์ หน้าอ้าง Reuters, AP, BBC, NYT ควรหาข่าวต้นทางมาแทนเมื่อเปิดได้ (apnews.com ยังไม่อยู่ในเครือข่าย) |
+| REF-338 | [Wikipedia: 2024 United Kingdom general election](https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election) | C | 27.1 (C229) | ตัวเลขจาก infobox และตารางผล ควรเทียบกับ House of Commons Library |
+
+สถานะการใช้ ณ 5 ธ.ค. 2026 (หลังกลุ่ม B): REF-327, 328, 331, 332 ใช้แล้ว (C227–C231) เหลือ REF-329 (มาคิอาเวลลี ตรวจไม่ได้) และ REF-330 (สำหรับรอบ 17–18B)
 
